@@ -13,3 +13,6 @@ O projeto ainda está em desenvolvimento, com planos para adicionar interativida
 ## Como Contribuir
 
 Se você tem interesse em contribuir ou entrar em contato para discutir ideias, sinta-se à vontade para abrir uma issue no repositório ou enviar um e-mail. Toda ajuda é bem-vinda para evoluir este projeto educacional!
+ 
+
+teste
